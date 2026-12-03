@@ -499,7 +499,7 @@
   </defs></svg>
   <div class="container">
     <h1>G&#x27;s Betting Report</h1>
-    <div class="subtitle">As of 2026-12-01 | Last synced 11:58 PM EST</div>
+    <div class="subtitle">As of 2026-12-01 | Last synced 12:00 AM EST</div>
     <div class="tabs">
       <button class="tab-btn active" data-tab="home">Home</button>
       <button class="tab-btn" data-tab="history">History</button>
@@ -532,7 +532,7 @@
         <section id="today-panel" class="card full today-panel" data-view="cards" aria-labelledby="today-title">
           <div class="today-header">
             <div>
-              <div class="today-heading"><h2 id="today-title">Today</h2><span class="today-date">Dec 2, 2026</span></div>
+              <div class="today-heading"><h2 id="today-title">Today</h2><span class="today-date">Dec 3, 2026</span></div>
               <div id="today-wager-count" class="note">0 wagers · 0 open · 0 settled</div>
             </div>
           <dl class="today-summary">
@@ -552,7 +552,7 @@
           <div class="today-header">
             <div>
               <div class="today-heading"><h2 id="upcoming-title">Upcoming Open Bets</h2></div>
-              <div id="upcoming-wager-count" class="note">1 open wagers · After Dec 2, 2026</div>
+              <div id="upcoming-wager-count" class="note">1 open wagers · After Dec 3, 2026</div>
             </div>
             <dl class="today-summary">
               <div data-today-total="open"><dt>Open risk</dt><dd class="today-risk-value">$682.50</dd></div>
@@ -1230,7 +1230,7 @@
       const netValue = panel.querySelector('[data-today-total="net"] dd');
       if (netValue) netValue.className = net > 0 ? 'positive' : net < 0 ? 'negative' : '';
       panel.querySelector(`#${panelKey}-wager-count`).textContent = upcoming
-        ? `${wagers} open wagers · After Dec 2, 2026`
+        ? `${wagers} open wagers · After Dec 3, 2026`
         : `${wagers} wagers · ${open} open · ${wagers - open} settled`;
       panel.querySelector(`#${panelKey}-filter-count`).textContent = `${league || 'All leagues'} · ${visible} of ${bets.length} bets`;
     };
